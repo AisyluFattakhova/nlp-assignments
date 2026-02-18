@@ -1,0 +1,6 @@
+# Requirements for Assignment1.ipynb
+nltk
+numpy
+matplotlib
+tqdm
+jupyter
